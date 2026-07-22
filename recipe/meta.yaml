@@ -1,5 +1,5 @@
 {% set name = "py4d-browser-transform" %}
-{% set version = "0.1.0" %}
+{% set version = "0.1.1" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/py4d_browser_transform-{{ version }}.tar.gz
-  sha256: 9437c1c2584af5daa9d2b2718c8362ac5db5524e17c67d846d80ed52a9b02217
+  sha256: 2c3a586b4aa64c0b8fa77c582cd5b0b0aeef25276a7650e16450887ca71c86f5
 
 build:
   noarch: python
